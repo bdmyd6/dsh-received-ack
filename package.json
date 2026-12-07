@@ -1,6 +1,6 @@
 {
   "name": "dsh-received-ack",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Mark a reply as received (Get) and rate it (like / dislike, long-press to upgrade to strong). Tells the model which replies you have read and how you rated them, without waking it or leaving a trace in the transcript.",
   "license": "MIT",
   "repository": {
