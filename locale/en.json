@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Received and rating",
+    "description": "Adds two tools to each assistant reply. Get: click to tell the model you have read that reply; long-press to withdraw. Like/Dislike: outline icons that fill with the accent colour and bounce on click; Like also emits particles. Click again to clear. Long-press an active icon to upgrade to a strong like or strong dislike, with a bolder animation and a stronger notice to the model. Nothing wakes the model or leaves a trace in the transcript; the model is told once, the next time it runs.",
+    "detail": "docs/DETAIL.md"
+  }
+}

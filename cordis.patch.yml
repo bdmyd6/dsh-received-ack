@@ -1,0 +1,6 @@
+# 「收到」插件 bundle。package.json 的 dsh.bundle.patch 指向这里。
+# id 必须等于插件代码导出的 name；name 是 npm 包名。
+- insert:
+    - id: dsh-received-ack
+      name: dsh-received-ack
+      config: {}
