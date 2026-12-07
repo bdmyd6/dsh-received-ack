@@ -1,0 +1,7 @@
+url: https://github.com/bdmyd6/dsh-received-ack
+name: bdmyd6/dsh-received-ack
+category: ui
+description:
+  en: Adds a Get button and like/dislike buttons to each assistant reply, with five rating levels, combo and flip easter eggs, and notifies the model once without waking it.
+  zh: 在每条 AI 回复上加 Get 收到按钮和赞/踩按钮，支持五档评价与连击、来回切换彩蛋，并在不唤醒模型的前提下通知它一次。
+icon: https://raw.githubusercontent.com/bdmyd6/dsh-received-ack/main/assets/icon-180.png
