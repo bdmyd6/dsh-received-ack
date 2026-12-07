@@ -46,17 +46,23 @@ A feedback plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepseek
 
 ## 安装
 
-**方式一：插件市场**
+### DSH Desktop（推荐）
 
-在 DSH 的插件市场（dshmarket）里搜索 `dsh-received-ack`，一键安装。
+在应用的 **插件市场**（dshmarket）中搜索 `dsh-received-ack` 并安装。桌面版的 profile 由应用管理；使用下面的命令可能会安装到另一个 profile，因此不建议用命令行给 Desktop 安装。
 
-**方式二：命令行**
+### 普通 `dsh web` 或自定义 profile
 
 ```sh
-dsh plugin --profile <你的 profile 名> add dsh-received-ack
+dsh plugin --profile <实际使用的 profile 名> add dsh-received-ack
 ```
 
-安装后刷新页面即可，无需重启。
+例如，普通 Web profile 通常是：
+
+```sh
+dsh plugin --profile web add dsh-received-ack
+```
+
+请把 `<实际使用的 profile 名>` 换成正在运行的 DSH 使用的 profile。命令会把包添加到该 profile 的依赖中；安装后按宿主提示刷新或重启。
 
 ## 兼容性
 
