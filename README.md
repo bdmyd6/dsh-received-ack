@@ -66,7 +66,8 @@ dsh plugin --profile web add dsh-received-ack
 
 ## 兼容性
 
-- DSH `0.2.2-rc.5`（在 Desktop 版本上开发与验证）。
+- `dsh-received-ack@0.2.4` 兼容 DSH `0.2.2-rc.5` 与 `0.2.3-alpha.4`。旧版插件 `0.2.3` 在 Alpha 上不能加载；请在插件管理器更新到 `0.2.4`，或在对应 Web profile 中显式安装 `dsh-received-ack@0.2.4`。
+- 「收到」和评价记录的存储位置、格式不变，不需要迁移。
 - 依赖官方的 `@deepseek-ai/dsh-*` 包，均以 `peerDependencies` 声明。
 
 ## 数据保存在哪里
