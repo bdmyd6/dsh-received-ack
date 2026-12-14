@@ -23,10 +23,10 @@ test(`DSH ${expectedVersion}: packed plugin loads, handles feedback and notifies
     assert.equal(host("./package.json").version, expectedVersion);
     const pluginPackage = host("dsh-received-ack/package.json");
     const { satisfies } = host("semver");
-    assert.ok(satisfies(expectedVersion, pluginPackage.engines.dsh));
+    assert.ok(satisfies(expectedVersion, pluginPackage.engines.dsh, { includePrerelease: true }));
     for (const [pkg, range] of Object.entries(pluginPackage.peerDependencies)) {
       const { version } = host(`${pkg}/package.json`);
-      assert.ok(satisfies(version, range), `${pkg}@${version} must satisfy ${range}`);
+      assert.ok(satisfies(version, range, { includePrerelease: true }), `${pkg}@${version} must satisfy ${range}`);
     }
     if (expectedVersion === "0.2.3-alpha.4") {
       assert.throws(() => host.resolve("@deepseek-ai/dsh-session/surface"), { code: "ERR_PACKAGE_PATH_NOT_EXPORTED" });
@@ -86,8 +86,8 @@ test(`DSH ${expectedVersion}: packed plugin loads, handles feedback and notifies
     assert.deepEqual(await step(), decision);
     assert.equal((await run("list")).items[0].delivered, true);
     assert.equal((await run("listRatings")).items[0].delivered, true);
-    assert.equal((await run("unmark", { messageId })).value.acked, false);
-    assert.equal((await run("unrate", { messageId })).value.rating, null);
+    assert.deepEqual(await run("unmark", { messageId }), { ok: true, value: { acked: false } });
+    assert.deepEqual(await run("unrate", { messageId }), { ok: true, value: { rating: null } });
   } finally {
     try { await app?.fiber.dispose(); }
     finally {

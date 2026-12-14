@@ -66,7 +66,8 @@ dsh plugin --profile web add dsh-received-ack
 
 ## 兼容性
 
-- `dsh-received-ack@0.2.4` 兼容 DSH `0.2.2-rc.5` 与 `0.2.3-alpha.4`。旧版插件 `0.2.3` 在 Alpha 上不能加载；请在插件管理器更新到 `0.2.4`，或在对应 Web profile 中显式安装 `dsh-received-ack@0.2.4`。
+- `dsh-received-ack@0.2.5` 声明兼容所有高于 DSH `0.2.2-rc.5` 的版本，不设上限，包括 `0.2.3-alpha.4` 和 `0.3.0-rc.1`。旧版插件 `0.2.3` 在 Alpha 上不能加载；请在插件管理器更新到 `0.2.5`，或在对应 Web profile 中显式安装 `dsh-received-ack@0.2.5`。
+- DSH 会把预发布版本纳入 `engines.dsh` 检查；为通过 npm 的 peer 依赖解析，当前 peer 范围也显式覆盖 `0.2.3` 和 `0.3.0` 预发布线。以后若要用其他新预发布线安装，可能需要再补充对应范围；正式版没有上限。
 - 「收到」和评价记录的存储位置、格式不变，不需要迁移。
 - 依赖官方的 `@deepseek-ai/dsh-*` 包，均以 `peerDependencies` 声明。
 
